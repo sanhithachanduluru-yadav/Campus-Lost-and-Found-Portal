@@ -37,14 +37,6 @@ app.use("/api/auth", authRoutes);
 app.use("/api/items", itemRoutes);
 app.use("/api/claims", claimRoutes);
 
-// Home route
-app.get("/", (req, res) => {
-    res.send(`
-        <h1>Campus Lost and Found Portal</h1>
-        <p>Backend server is running successfully!</p>
-    `);
-});
-
 // 404 Route
 app.use((req, res) => {
     res.status(404).json({
