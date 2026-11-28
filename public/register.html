@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusConnect | Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="login.html" class="logo">CampusConnect</a>
+        <a href="login.html" class="nav-link">Login</a>
+    </nav>
+
+    <main class="auth-container">
+        <section class="auth-card">
+            <h1>Create Account</h1>
+            <p>Join the CampusConnect community.</p>
+
+            <form id="registerForm">
+                <label>Full Name</label>
+                <input type="text" id="name" required placeholder="Enter your name">
+
+                <label>Email Address</label>
+                <input type="email" id="email" required placeholder="Enter your email">
+
+                <label>Password</label>
+                <input type="password" id="password" required minlength="8" placeholder="Minimum 8 characters">
+
+                <button type="submit" class="btn">Register</button>
+                <p id="message" class="message"></p>
+            </form>
+
+            <p class="auth-footer">
+                Already registered? <a href="login.html">Login here</a>
+            </p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

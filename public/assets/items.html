@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Items | CampusConnect</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="../student-dashboard.html" class="logo">CampusConnect</a>
+        <a href="../student-dashboard.html" class="nav-link">Dashboard</a>
+    </nav>
+
+    <main class="container">
+        <section class="welcome">
+            <h1>Browse Lost & Found Items</h1>
+            <p>Search for items reported around your campus.</p>
+        </section>
+
+        <section class="search-panel">
+            <input type="text" id="searchKeyword" placeholder="Search by item name...">
+
+            <select id="searchType">
+                <option value="">All Items</option>
+                <option value="Lost">Lost</option>
+                <option value="Found">Found</option>
+            </select>
+
+            <button class="btn" onclick="searchItems()">Search</button>
+        </section>
+
+        <div id="itemsList" class="item-grid"></div>
+    </main>
+
+    <script src="../script.js"></script>
+</body>
+</html>

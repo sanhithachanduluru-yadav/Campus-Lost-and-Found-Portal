@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Item | CampusConnect</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="../student-dashboard.html" class="logo">CampusConnect</a>
+        <a href="../student-dashboard.html" class="nav-link">Dashboard</a>
+    </nav>
+
+    <main class="auth-container">
+        <section class="auth-card wide-card">
+            <h1>Report an Item</h1>
+            <p>Tell us about the item you lost or found.</p>
+
+            <form id="reportForm">
+
+                <label>Item Name</label>
+                <input type="text" id="title" required
+                    placeholder="Enter item name">
+
+                <label>Description</label>
+                <textarea id="description" required
+                    placeholder="Describe the item"></textarea>
+
+                <label>Category</label>
+                <select id="category" required>
+                    <option value="">Select category</option>
+                    <option value="Electronics">Electronics</option>
+                    <option value="Books">Books</option>
+                    <option value="Bags">Bags</option>
+                    <option value="Clothing">Clothing</option>
+                    <option value="Documents">Documents</option>
+                    <option value="Accessories">Accessories</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label>Location</label>
+                <input type="text" id="location" required
+                    placeholder="Where was it lost or found?">
+
+                <label>Date</label>
+                <input type="date" id="date" required>
+
+                <label>Listing Type</label>
+                <select id="listingType" required>
+                    <option value="">Select type</option>
+                    <option value="Lost">Lost</option>
+                    <option value="Found">Found</option>
+                </select>
+
+                
+
+                <button type="submit" class="btn">
+                    Submit Report
+                </button>
+
+                <p id="message" class="message"></p>
+
+            </form>
+        </section>
+    </main>
+
+    <script src="../script.js"></script>
+
+</body>
+</html>

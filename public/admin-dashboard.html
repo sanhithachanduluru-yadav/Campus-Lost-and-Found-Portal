@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | CampusConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="admin-dashboard.html" class="logo">CampusConnect Admin</a>
+        <button class="btn btn-small" onclick="logout()">Logout</button>
+    </nav>
+
+    <main class="container">
+        <section class="welcome">
+            <h1>Admin Dashboard</h1>
+            <p>Manage campus lost and found listings and claims.</p>
+        </section>
+
+        <section class="stats-grid">
+            <div class="stat-card">
+                <h3 id="totalItems">0</h3>
+                <p>Total Items</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="lostItems">0</h3>
+                <p>Lost Items</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="foundItems">0</h3>
+                <p>Found Items</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="pendingClaims">0</h3>
+                <p>Pending Claims</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Manage Items</h2>
+            <div id="adminItems"></div>
+        </section>
+
+        <section class="section">
+            <h2>Manage Claims</h2>
+            <div id="adminClaims"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
