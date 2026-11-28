@@ -1,4 +1,9 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* =====================================
+   1. GLOBAL SETTINGS
+===================================== */
 
 :root {
     --teal: #087f78;
@@ -17,11 +22,16 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: 'Poppins', sans-serif;
     background: var(--cream);
     color: var(--text);
     min-height: 100vh;
+    line-height: 1.6;
 }
 
 a {
@@ -29,27 +39,217 @@ a {
     color: var(--teal);
 }
 
+/* =====================================
+   2. NAVIGATION BAR
+===================================== */
+
 .navbar {
     background: var(--white);
-    padding: 18px 6%;
+    min-height: 76px;
+    padding: 15px 7%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 15px;
+    gap: 20px;
     box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+    position: relative;
+    z-index: 10;
 }
 
 .logo {
-    font-size: 23px;
+    font-size: 25px;
     font-weight: 700;
+    color: var(--teal);
+    letter-spacing: -0.5px;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.navbar nav a {
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.navbar nav a:hover {
     color: var(--teal);
 }
 
-.nav-link {
-    margin-left: 18px;
-    font-size: 14px;
-    font-weight: 500;
+/* =====================================
+   3. HOMEPAGE HERO SECTION
+===================================== */
+
+.hero {
+    min-height: 520px;
+    padding: 85px 9%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: left;
+    color: var(--white);
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(7, 48, 52, 0.82),
+            rgba(7, 48, 52, 0.40)
+        ),
+        url("assets/sai_university_pic.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
+
+.hero h1 {
+    font-size: 46px;
+    font-weight: 700;
+    line-height: 1.25;
+    max-width: 700px;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    max-width: 650px;
+    font-size: 16px;
+    line-height: 1.9;
+    color: #f1f5f4;
+    margin-bottom: 28px;
+}
+
+/* =====================================
+   4. HERO BUTTONS
+===================================== */
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.hero-buttons .btn {
+    margin-top: 0;
+}
+
+.hero-buttons .btn-outline {
+    background: transparent;
+    border: 2px solid var(--white);
+    color: var(--white);
+}
+
+.hero-buttons .btn-outline:hover {
+    background: var(--white);
+    color: var(--dark-teal);
+}
+
+/* =====================================
+   5. FEATURES SECTION
+===================================== */
+
+.features {
+    padding: 70px 8%;
+    text-align: center;
+    background: var(--cream);
+}
+
+.features h2 {
+    font-size: 29px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 38px;
+}
+
+.feature-container {
+    max-width: 1150px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    align-items: stretch;
+}
+
+.feature-card {
+    background: var(--white);
+    padding: 35px 25px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 240px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(8, 127, 120, 0.12);
+}
+
+.feature-card h3 {
+    font-size: 18px;
+    color: var(--dark-teal);
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.feature-card .btn {
+    margin-top: auto;
+}
+
+/* =====================================
+   6. ABOUT SECTION
+===================================== */
+
+.about {
+    background: var(--mint);
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 28px;
+    color: var(--dark-teal);
+    margin-bottom: 15px;
+}
+
+.about p {
+    max-width: 850px;
+    margin: 0 auto;
+    font-size: 15px;
+    color: var(--text);
+    line-height: 1.9;
+}
+
+/* =====================================
+   7. FOOTER
+===================================== */
+
+footer {
+    background: #123d3a;
+    color: var(--white);
+    text-align: center;
+    padding: 22px 15px;
+    font-size: 13px;
+}
+
+/* =====================================
+   8. GENERAL CONTAINER
+===================================== */
 
 .container {
     width: 88%;
@@ -72,6 +272,10 @@ a {
 .welcome p {
     color: var(--muted);
 }
+
+/* =====================================
+   9. LOGIN AND REGISTER
+===================================== */
 
 .auth-container {
     min-height: 85vh;
@@ -136,19 +340,23 @@ textarea {
     resize: vertical;
 }
 
+/* =====================================
+   10. BUTTONS
+===================================== */
+
 .btn {
     display: inline-block;
     border: none;
     background: var(--teal);
     color: var(--white);
-    padding: 12px 20px;
-    border-radius: 9px;
+    padding: 12px 22px;
+    border-radius: 8px;
     font-family: inherit;
     font-size: 14px;
     font-weight: 600;
     cursor: pointer;
     margin-top: 15px;
-    transition: 0.2s;
+    transition: 0.3s ease;
 }
 
 .btn:hover {
@@ -175,6 +383,10 @@ textarea {
     font-size: 13px;
     margin-top: 12px;
 }
+
+/* =====================================
+   11. DASHBOARD
+===================================== */
 
 .dashboard-grid,
 .stats-grid {
@@ -216,6 +428,10 @@ textarea {
     color: var(--muted);
 }
 
+/* =====================================
+   12. GENERAL SECTIONS
+===================================== */
+
 .section {
     margin-top: 40px;
 }
@@ -223,6 +439,10 @@ textarea {
 .section h2 {
     margin-bottom: 20px;
 }
+
+/* =====================================
+   13. ITEM CARDS
+===================================== */
 
 .item-grid {
     display: grid;
@@ -269,6 +489,10 @@ textarea {
     font-weight: 600;
 }
 
+/* =====================================
+   14. SEARCH PANEL
+===================================== */
+
 .search-panel {
     background: var(--white);
     padding: 20px;
@@ -282,6 +506,10 @@ textarea {
 .search-panel .btn {
     margin: 0;
 }
+
+/* =====================================
+   15. ADMIN PANEL
+===================================== */
 
 .admin-row {
     background: var(--white);
@@ -300,19 +528,79 @@ textarea {
     width: auto;
 }
 
+/* =====================================
+   16. RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 900px) {
+
+    .feature-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 70px 7%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+}
+
 @media (max-width: 650px) {
+
     .navbar {
-        flex-wrap: wrap;
+        flex-direction: column;
+        padding: 16px 5%;
+        gap: 12px;
     }
 
-    .navbar div {
-        display: flex;
-        flex-wrap: wrap;
+    .navbar nav {
+        gap: 22px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .hero {
+        min-height: 420px;
+        padding: 55px 6%;
         align-items: center;
+        text-align: center;
     }
 
-    .nav-link {
-        margin: 5px;
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .features {
+        padding: 50px 6%;
+    }
+
+    .features h2 {
+        font-size: 23px;
+    }
+
+    .feature-container {
+        grid-template-columns: 1fr;
+    }
+
+    .about {
+        padding: 45px 7%;
+    }
+
+    .about h2 {
+        font-size: 24px;
     }
 
     .container {
